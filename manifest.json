@@ -1,0 +1,14 @@
+{
+  "name": "Brainrot Exterminator",
+  "description": "Preventing user from consuming short form videos",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": ["tabs", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html"
+  }
+}
